@@ -35,7 +35,7 @@ const TeamDetails1 = async ({ currentSlug }) => {
           <div className="lg:col-span-7">
             <div className="team-details__content">
               <h2 className="team-details__name title-anim">
-                Hello, I am {name}
+                {name}
               </h2>
               <span
                 className="team-details__desig wow fadeInUp"
