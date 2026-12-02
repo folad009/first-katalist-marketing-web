@@ -42,8 +42,8 @@ export default async function TeamDetails({ params }) {
 					<main>
 						<HeaderSpace />
 						<HeroInner banner="team"
-							title={"Team details"}
-							text={member.name ?? "Team details"}
+							title={member.name}
+							text={member.desig ?? "Team details"}
 						/>
 						<TeamDetails1 currentSlug={slug} />
 						<Cta />
